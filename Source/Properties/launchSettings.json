@@ -1,0 +1,18 @@
+﻿{
+  "profiles": {
+    "ThirdPersonController": {
+      "commandName": "Executable",
+      "workingDirectory": "C:/dev/flax projects/MEPROJECT/Plugins/ThirdPersonController",
+      "executablePath": "C:/Program Files (x86)/Flax/Flax_1.10/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"C:/dev/flax projects/MEPROJECT/Plugins/ThirdPersonController\"",
+      "nativeDebugging": false
+    },
+    "ThirdPersonControllerEditor": {
+      "commandName": "Executable",
+      "workingDirectory": "C:/dev/flax projects/MEPROJECT/Plugins/ThirdPersonController",
+      "executablePath": "C:/Program Files (x86)/Flax/Flax_1.10/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"C:/dev/flax projects/MEPROJECT/Plugins/ThirdPersonController\"",
+      "nativeDebugging": false
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+	"ID": "e0581060497aa3c821c2b88a50a36dcd",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6705,
+	"Data": [
+	{
+		"ID": "9f3389604c9999e369cd03a9f5b26c35",
+		"TypeName": "FlaxEngine.EmptyActor",
+		"Name": "CameraPivot"
+	},
+	{
+		"ID": "a479edb047e22018fe0a2fb16a1aa59b",
+		"TypeName": "Game.CameraController",
+		"ParentID": "9f3389604c9999e369cd03a9f5b26c35",
+		"V": {
+	"target": "951f6cc449e665b8855437bc6d6a2455",
+	"camera": "3edd81914252c5e316a8939b035cec20",
+	"cameraOffset": {
+		"X": 0.0,
+		"Y": 60.0,
+		"Z": -500.0
+	},
+	"mouseSensitivity": 0.2,
+	"verticalClamp": {
+		"X": -10.0,
+		"Y": 70.0
+	},
+	"defaultLayerMask": {
+		"Mask": 1
+	}
+}
+	},
+	{
+		"ID": "3edd81914252c5e316a8939b035cec20",
+		"TypeName": "FlaxEngine.Camera",
+		"ParentID": "9f3389604c9999e369cd03a9f5b26c35",
+		"Name": "Camera",
+		"Transform": {
+			"Translation": {
+				"X": 0.0,
+				"Y": 113.44082641601563,
+				"Z": -230.34738159179688
+			}
+		},
+		"StaticFlags": 0
+	}
+]
+}

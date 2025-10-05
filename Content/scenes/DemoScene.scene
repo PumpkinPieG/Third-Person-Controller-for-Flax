@@ -1,0 +1,372 @@
+{
+	"ID": "d219ea2c4fdb0228b1677eadba63f344",
+	"TypeName": "FlaxEngine.SceneAsset",
+	"EngineBuild": 6705,
+	"Data": [
+		{
+			"ID": "d219ea2c4fdb0228b1677eadba63f344",
+			"TypeName": "FlaxEngine.Scene",
+			"LightmapSettings": {
+				"IndirectLightingIntensity": 1.0,
+				"GlobalObjectsScale": 1.0,
+				"ChartsPadding": 3,
+				"AtlasSize": 1024,
+				"BounceCount": 1,
+				"CompressLightmaps": true,
+				"UseGeometryWithNoMaterials": true,
+				"Quality": 100
+			},
+			"CSG": {
+				"Model": "64bcb7a44645c7421a65d2897596db97",
+				"Data": "7f7bb7ab4137bcb5ca3ce3971fb7167f",
+				"CollisionData": "d8bf34174642df9990385aa88cffbc56"
+			}
+		},
+		{
+			"ID": "6ff0581d474c84230b3d0fa9f17e0972",
+			"TypeName": "ExitOnEsc",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"V": {}
+		},
+		{
+			"ID": "28553d634087c67c711ebd96080482aa",
+			"TypeName": "FlaxEngine.EmptyActor",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "Visuals"
+		},
+		{
+			"ID": "bc81376747666609b0974580a21519a1",
+			"TypeName": "FlaxEngine.Sky",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Sky",
+			"Transform": {
+				"Translation": {
+					"X": -69.65292358398438,
+					"Y": 124.01800537109376,
+					"Z": 35.34806823730469
+				}
+			},
+			"Sun": "deecf0894777293a4f478dadacf2a6f8",
+			"SunPower": 10.0
+		},
+		{
+			"ID": "da5e1c454a56377517d41686ebb0348f",
+			"TypeName": "FlaxEngine.EnvironmentProbe",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Environment Probe",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 249.3258056640625,
+					"Z": 0.0
+				}
+			},
+			"ProbeID": "1e1fb3a7447c1265b15967b480549d98"
+		},
+		{
+			"ID": "deecf0894777293a4f478dadacf2a6f8",
+			"TypeName": "FlaxEngine.DirectionalLight",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Directional Light",
+			"Transform": {
+				"Translation": {
+					"X": -1.6893305778503418,
+					"Y": 267.7931823730469,
+					"Z": 0.0
+				},
+				"Orientation": {
+					"X": 0.5176515579223633,
+					"Y": 0.0833025798201561,
+					"Z": 0.06534233689308167,
+					"W": 0.8490158915519714
+				}
+			},
+			"Color": {
+				"R": 1.0,
+				"G": 0.9770245552062988,
+				"B": 0.8860000371932983,
+				"A": 1.0
+			}
+		},
+		{
+			"ID": "eb18e84d41670d6314174b89a1d5ffea",
+			"TypeName": "FlaxEngine.SkyLight",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "SkyLight",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 150.0,
+					"Z": 0.0
+				}
+			},
+			"BakedProbe": "1c0e10484ff57d402275289550564b9f",
+			"Mode": 0
+		},
+		{
+			"ID": "4a9d87134ab42f4294db6bbcf1902bde",
+			"TypeName": "FlaxEngine.StaticModel",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "Floor",
+			"Transform": {
+				"Scale": {
+					"X": 22.165735244750977,
+					"Y": 0.5,
+					"Z": 22.165735244750977
+				}
+			},
+			"Model": "b43f0f8f4aaba3f3156896a5a22ba493",
+			"Buffer": {
+				"Entries": [
+					{
+						"Material": "382f1ae946c519eff6e6f3a2965cf56b",
+						"ShadowsMode": 3,
+						"Visible": true,
+						"ReceiveDecals": true
+					}
+				]
+			}
+		},
+		{
+			"ID": "4a7045e748c74e3de29afd8856f99205",
+			"TypeName": "FlaxEngine.BoxCollider",
+			"ParentID": "4a9d87134ab42f4294db6bbcf1902bde",
+			"Name": "BoxCollider",
+			"Size": {
+				"X": 100.0,
+				"Y": 75.0,
+				"Z": 100.0
+			}
+		},
+		{
+			"ID": "951f6cc449e665b8855437bc6d6a2455",
+			"PrefabID": "8465578344b3fa0a3cb89f956a73928b",
+			"PrefabObjectID": "271c79de49268ac5719928ae2942eeaa",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 49.470062255859375,
+					"Z": 0.0
+				}
+			}
+		},
+		{
+			"ID": "febc7efe48106d701e5b568fc7466884",
+			"PrefabID": "8465578344b3fa0a3cb89f956a73928b",
+			"PrefabObjectID": "86d108b446521cd7484ffcb5c4176d52",
+			"ParentID": "951f6cc449e665b8855437bc6d6a2455",
+			"V": {
+				"camera": "b0d72c3746caebca055e1f921ca21c7c"
+			}
+		},
+		{
+			"ID": "db97adaf4c67047fb5a730b30d2fc29d",
+			"PrefabID": "8465578344b3fa0a3cb89f956a73928b",
+			"PrefabObjectID": "505c6afd4304d94d6e7e4c8502d6bb0e",
+			"ParentID": "951f6cc449e665b8855437bc6d6a2455",
+			"Buffer": {
+				"Entries": [
+					{}
+				]
+			}
+		},
+		{
+			"ID": "4cab63ae490e6d2ed2ab928b3c21b029",
+			"PrefabID": "8465578344b3fa0a3cb89f956a73928b",
+			"PrefabObjectID": "523e89d04333d02a449997929a930170",
+			"ParentID": "db97adaf4c67047fb5a730b30d2fc29d",
+			"Buffer": {
+				"Entries": [
+					{}
+				]
+			}
+		},
+		{
+			"ID": "27f1ca4e43578b4acbce7baeca9a9e48",
+			"TypeName": "FlaxEngine.StaticModel",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "Cube",
+			"Transform": {
+				"Translation": {
+					"X": -106.29470825195313,
+					"Y": 75.0,
+					"Z": 446.1817626953125
+				}
+			},
+			"Model": "b43f0f8f4aaba3f3156896a5a22ba493",
+			"Buffer": {
+				"Entries": [
+					{
+						"Material": "00000000000000000000000000000000",
+						"ShadowsMode": 3,
+						"Visible": true,
+						"ReceiveDecals": true
+					}
+				]
+			}
+		},
+		{
+			"ID": "fa1396c045271e61971e1189e95a3214",
+			"TypeName": "FlaxEngine.BoxCollider",
+			"ParentID": "27f1ca4e43578b4acbce7baeca9a9e48",
+			"Name": "BoxCollider"
+		},
+		{
+			"ID": "ac9364954e39ffc92e9589a43a9a9d00",
+			"PrefabID": "e0581060497aa3c821c2b88a50a36dcd",
+			"PrefabObjectID": "9f3389604c9999e369cd03a9f5b26c35",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 19.906951904296875,
+					"Z": 0.0
+				}
+			}
+		},
+		{
+			"ID": "779db778488153848e2374876499bcf0",
+			"PrefabID": "e0581060497aa3c821c2b88a50a36dcd",
+			"PrefabObjectID": "a479edb047e22018fe0a2fb16a1aa59b",
+			"ParentID": "ac9364954e39ffc92e9589a43a9a9d00",
+			"V": {
+				"target": "951f6cc449e665b8855437bc6d6a2455"
+			}
+		},
+		{
+			"ID": "b0d72c3746caebca055e1f921ca21c7c",
+			"PrefabID": "e0581060497aa3c821c2b88a50a36dcd",
+			"PrefabObjectID": "3edd81914252c5e316a8939b035cec20",
+			"ParentID": "ac9364954e39ffc92e9589a43a9a9d00"
+		},
+		{
+			"ID": "69f82e9c4c533def36a5daa5dab94aef",
+			"TypeName": "FlaxEngine.StaticModel",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "Cube 0",
+			"Transform": {
+				"Translation": {
+					"X": 46.5867919921875,
+					"Y": 277.0054626464844,
+					"Z": 792.1190185546875
+				},
+				"Scale": {
+					"X": 5.0,
+					"Y": 5.0,
+					"Z": 1.0
+				}
+			},
+			"Model": "b43f0f8f4aaba3f3156896a5a22ba493",
+			"Buffer": {
+				"Entries": [
+					{
+						"Material": "00000000000000000000000000000000",
+						"ShadowsMode": 3,
+						"Visible": true,
+						"ReceiveDecals": true
+					}
+				]
+			}
+		},
+		{
+			"ID": "06c09f81408508aaeefaaa801ed2aa9c",
+			"TypeName": "FlaxEngine.BoxCollider",
+			"ParentID": "69f82e9c4c533def36a5daa5dab94aef",
+			"Name": "BoxCollider"
+		},
+		{
+			"ID": "105d924a4bcf0362da5cc291f421c7df",
+			"TypeName": "FlaxEngine.BoxBrush",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "BoxBrush",
+			"Transform": {
+				"Translation": {
+					"X": -438.4949951171875,
+					"Y": 291.6689147949219,
+					"Z": 0.0
+				},
+				"Scale": {
+					"X": 1.0,
+					"Y": 5.346229076385498,
+					"Z": 9.69899559020996
+				}
+			},
+			"Surfaces": [
+				{},
+				{},
+				{},
+				{},
+				{},
+				{}
+			]
+		},
+		{
+			"ID": "98c532034f23b19a121b1ab5422409e6",
+			"TypeName": "FlaxEngine.StaticModel",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "CSG.Model",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": -5.092529296875,
+					"Z": 0.0
+				}
+			},
+			"HideFlags": 4,
+			"Model": "64bcb7a44645c7421a65d2897596db97",
+			"Buffer": {
+				"Entries": [
+					{
+						"Material": "00000000000000000000000000000000",
+						"ShadowsMode": 3,
+						"Visible": true,
+						"ReceiveDecals": true
+					}
+				]
+			}
+		},
+		{
+			"ID": "ce0ebc704dfd720ad9659da16afb6245",
+			"TypeName": "FlaxEngine.MeshCollider",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "CSG.Collider",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": -5.092529296875,
+					"Z": 0.0
+				}
+			},
+			"HideFlags": 4,
+			"CollisionData": "d8bf34174642df9990385aa88cffbc56"
+		},
+		{
+			"ID": "bad277e44a21e1bcfa3b1b9aeae6619b",
+			"TypeName": "FlaxEngine.BoxBrush",
+			"ParentID": "d219ea2c4fdb0228b1677eadba63f344",
+			"Name": "BoxBrush 0",
+			"Transform": {
+				"Translation": {
+					"X": -438.4949951171875,
+					"Y": 167.32464599609375,
+					"Z": 0.0
+				},
+				"Scale": {
+					"X": 1.3302652835845947,
+					"Y": 3.271915912628174,
+					"Z": 3.326484441757202
+				}
+			},
+			"Mode": 1,
+			"Surfaces": [
+				{},
+				{},
+				{},
+				{},
+				{},
+				{}
+			]
+		}
+	]
+}

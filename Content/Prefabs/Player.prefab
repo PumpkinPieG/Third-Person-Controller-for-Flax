@@ -1,0 +1,80 @@
+{
+	"ID": "8465578344b3fa0a3cb89f956a73928b",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6705,
+	"Data": [
+	{
+		"ID": "271c79de49268ac5719928ae2942eeaa",
+		"TypeName": "FlaxEngine.CharacterController",
+		"ParentID": "00000000000000000000000000000000",
+		"Name": "Player",
+		"Layer": 1,
+		"Tag": "Player",
+		"Center": {
+			"X": 0.0,
+			"Y": 50.0,
+			"Z": 0.0
+		},
+		"Radius": 25.0,
+		"Height": 50.0
+	},
+	{
+		"ID": "86d108b446521cd7484ffcb5c4176d52",
+		"TypeName": "MEPROJECT.playerController",
+		"ParentID": "271c79de49268ac5719928ae2942eeaa",
+		"V": {
+			"camera": "b0d72c3746caebca055e1f921ca21c7c",
+			"rotationSpeed": 15.0,
+			"characterController": "271c79de49268ac5719928ae2942eeaa"
+		}
+	},
+	{
+		"ID": "505c6afd4304d94d6e7e4c8502d6bb0e",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "271c79de49268ac5719928ae2942eeaa",
+		"Name": "PlayerModel",
+		"Layer": 1,
+		"Model": "3f82e57744f57c28285150b646ad2198",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "523e89d04333d02a449997929a930170",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "505c6afd4304d94d6e7e4c8502d6bb0e",
+		"Name": "Eyes",
+		"Transform": {
+			"Translation": {
+				"X": 0.0,
+				"Y": 73.31310272216797,
+				"Z": 18.310386657714844
+			},
+			"Scale": {
+				"X": 0.3297826647758484,
+				"Y": 0.09339644014835358,
+				"Z": 0.1861104518175125
+			}
+		},
+		"Layer": 1,
+		"Model": "b43f0f8f4aaba3f3156896a5a22ba493",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	}
+]
+}

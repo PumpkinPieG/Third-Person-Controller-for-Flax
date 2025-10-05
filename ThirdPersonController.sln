@@ -1,0 +1,74 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31314.256
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Flax", "Flax", "{5BEDF412-6BEB-400B-8541-7C9D4D2E44C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThirdPersonController", "Source\ThirdPersonController.csproj", "{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Flax", "Cache\Projects\Flax.vcxproj", "{6123B128-BEA0-4198-8AE5-A8EEE5915983}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThirdPersonControllerEditor", "Source\ThirdPersonControllerEditor.csproj", "{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}"
+	ProjectSection(ProjectDependencies) = postProject
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E} = {413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildScripts", "Cache\Projects\BuildScripts.csproj", "{D711254B-DFA7-4A9F-ACB7-187E3567BF53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Editor.Debug|Win64 = Editor.Debug|Win64
+		Editor.Development|Win64 = Editor.Development|Win64
+		Editor.Release|Win64 = Editor.Release|Win64
+		Game.Debug|Win64 = Game.Debug|Win64
+		Game.Development|Win64 = Game.Development|Win64
+		Game.Release|Win64 = Game.Release|Win64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Debug|Win64.ActiveCfg = Editor.Windows.Debug|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Debug|Win64.Build.0 = Editor.Windows.Debug|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Development|Win64.ActiveCfg = Editor.Windows.Development|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Development|Win64.Build.0 = Editor.Windows.Development|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Release|Win64.ActiveCfg = Editor.Windows.Release|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Editor.Release|Win64.Build.0 = Editor.Windows.Release|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Debug|Win64.ActiveCfg = Game.Windows.Debug|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Debug|Win64.Build.0 = Game.Windows.Debug|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Development|Win64.ActiveCfg = Game.Windows.Development|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Development|Win64.Build.0 = Game.Windows.Development|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Release|Win64.ActiveCfg = Game.Windows.Release|x64
+		{413D51ED-A90B-43A4-B619-FEBF8DFFBF3E}.Game.Release|Win64.Build.0 = Game.Windows.Release|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Editor.Debug|Win64.ActiveCfg = Editor.Windows.Debug|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Editor.Development|Win64.ActiveCfg = Editor.Windows.Development|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Editor.Release|Win64.ActiveCfg = Editor.Windows.Release|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Game.Debug|Win64.ActiveCfg = Game.Windows.Debug|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Game.Development|Win64.ActiveCfg = Game.Windows.Development|x64
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983}.Game.Release|Win64.ActiveCfg = Game.Windows.Release|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Debug|Win64.ActiveCfg = Editor.Windows.Debug|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Debug|Win64.Build.0 = Editor.Windows.Debug|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Development|Win64.ActiveCfg = Editor.Windows.Development|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Development|Win64.Build.0 = Editor.Windows.Development|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Release|Win64.ActiveCfg = Editor.Windows.Release|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Editor.Release|Win64.Build.0 = Editor.Windows.Release|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Debug|Win64.ActiveCfg = Game.Windows.Debug|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Debug|Win64.Build.0 = Game.Windows.Debug|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Development|Win64.ActiveCfg = Game.Windows.Development|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Development|Win64.Build.0 = Game.Windows.Development|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Release|Win64.ActiveCfg = Game.Windows.Release|x64
+		{8B1E5C19-77F4-45B8-9ED9-BDB842DCCB98}.Game.Release|Win64.Build.0 = Game.Windows.Release|x64
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Editor.Debug|Win64.ActiveCfg = Debug|Any CPU
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Editor.Development|Win64.ActiveCfg = Debug|Any CPU
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Editor.Release|Win64.ActiveCfg = Debug|Any CPU
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Game.Debug|Win64.ActiveCfg = Debug|Any CPU
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Game.Development|Win64.ActiveCfg = Debug|Any CPU
+		{D711254B-DFA7-4A9F-ACB7-187E3567BF53}.Game.Release|Win64.ActiveCfg = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6123B128-BEA0-4198-8AE5-A8EEE5915983} = {5BEDF412-6BEB-400B-8541-7C9D4D2E44C7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1AB3D90-3861-4930-848A-9ED2E3982FF4}
+	EndGlobalSection
+EndGlobal
